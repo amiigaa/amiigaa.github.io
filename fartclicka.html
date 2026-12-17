@@ -1,0 +1,938 @@
+<!-- 
+ december 17, 2026 
+ literally the messiest code to ever exist. 
+ like i genuinely did not think this level of bullshit was possible to achieve. 
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣤⣄⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⠋⠀⠹⣷⡀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⠀⠀⢹⡇⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡇⠀⠀⠀⠸⣿⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⡇⠀⠀⠀⠀⣿⣠⣤⣤⣄⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣸⣧⠀⠀⠀⠀⣿⡏⠀⠈⣿⡆
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡾⠉⠉⠟⠀⠀⠀⠀⠉⠁⠀⠀⢹⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⢠⣶⣦⠀⠀⠀⢸⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠇
+⣠⣄⠀⠀⠀⠀⠀⢀⣾⠁⢹⣧⠀⠀⢈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠏⠀
+⣿⠛⢷⣤⣤⡴⠶⠾⠃⠀⠀⣿⢀⣴⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⣀⣼⠏⠀⠀
+⢻⡆⣀⡀⠀⠀⠀⠀⣀⣀⠀⣿⡟⠁⠀⠀⠀⠀⠀⢀⣠⣤⠶⠞⠋⠁⠀⠀⠀
+⠸⣿⡿⠟⣿⣄⡾⠟⡛⢓⣿⠋⠀⠀⠀⣀⣤⡶⠞⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠹⣷⣼⣁⣽⣧⣽⠿⠋⢁⣠⣴⠶⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⣠⡿⠛⠉⠁⠀⠀⠰⣯⣁⣠⠴⠛⢻⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢀⣾⠋⢀⣄⠀⠀⠀⣀⠀⢿⡷⠦⠴⠶⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢸⡏⢠⣿⢹⣧⠀⣾⠻⣧⠘⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠘⢷⠟⠁⢸⡏⠀⣿⠀⠻⣦⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⡇⢸⡟⠀⠀⠈⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠈⠙⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+ --> 
+  
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>amiiga fart clicka</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="img/anarchy.png">
+  <style>
+
+     .p {
+
+color:#6cdf49;
+
+      
+    }
+
+    .h1 {
+
+color:#5e59e4;
+
+
+    }
+
+@keyframes dialoguw {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+#dialogue.dialoguw {
+  animation: fade 0.6s ease-out forwards;
+}
+
+
+@keyframes fade {
+  0% {
+    opacity: 1;transform: scale(1.2);
+  }
+
+  20% {
+    opacity: 1;transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+    body {
+      min-height: 500px;
+      margin: 0;
+      box-sizing: border-box;
+      display: grid;
+      place-items: center;
+      background-color: #0b0516;
+  background-image: radial-gradient(#063508 1px, transparent 1px);
+  background-size: 20px 20px;
+      font-family: "Ubuntu Mono";
+    }
+
+    .game {
+      width: min(50%, 480px);
+      padding: 18px;
+      align-items: center;
+      justify-items:center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .game h1 {
+      margin: 8px 8px 8px;
+      font-size: clamp(1.7rem, 6vw, 2.5rem);
+    }
+
+    .clickthe {
+      margin: 0 0 14px;
+    }
+
+    .gwindow {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    @media (max-width: 700px) {
+      .game {
+        box-sizing: border-box;
+        width: min(100%, 516px);
+      }
+
+      .gwindow {
+        width: 100%;
+      }
+    }
+
+    .gwindow-bg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+    }
+
+    .gwindow--no .gwindow-bg {
+      background-;
+    }
+
+    .gwindow--farter-found .gwindow-bg {
+      content: url("/img/js/fartotchi/fartroom.png");
+      user-select: none;
+    }
+
+    .upgrade-show {
+      position: absolute;
+      z-index: 5;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .upgrade-show-image {
+      position: absolute;
+      width: 22%;
+      height: 28%;
+      object-fit: contain;
+    }
+
+    .housespot {
+      position: absolute;
+      top: 49%;
+      left: 58%;
+      width: 19%;
+      height: 17%;
+      padding: 0;
+      border: 2px dashed transparent;
+      background: transparent;
+      cursor: pointer;
+    }
+
+
+    .fart {
+      position: absolute;
+      inset: 5% 0 0;
+      width: 100%;
+      height: 95%;
+      object-fit: contain;
+      image-rendering: pixelated;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .farter-click-target {
+      position: absolute;
+      z-index: 3;
+      top: 21%;
+      left: 25%;
+      width: 50%;
+      height: 70%;
+      border: 3px dashed transparent;
+      background: transparent;
+      cursor: pointer;
+    }
+
+
+    .fart--happy {
+      animation: yaoibouns 350ms ease;
+    }
+
+    .speechbub {
+      position: absolute;
+      z-index: 4;
+      top: 5%;
+      left: 4%;
+      width: min(32%, 230px);
+      padding: 10px 12px;
+      background: #f5ff9a;
+      color:#5a91ff;
+      font-weight: 700;
+    }
+
+    .dialogue {
+      font-size: 1rem;
+      font-weight:bold;
+      margin: 20px;
+      min-height: 2em;
+    }
+
+    @media (max-width: 380px) {
+      .dialogue {
+        min-height: 3em;
+      }
+    }
+
+    @media (max-width: 300px) {
+      .dialogue {
+        min-height: 4em;
+      }
+    }
+
+    .choices {
+      min-height: 44px;
+    }
+
+    .choices button,
+    .tut-next {
+      min-width: 90px;
+      padding: 9px 18px;
+      background: #5a91ff;
+      color:#c7f194;
+      border:none;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .choices button:hover,
+    .tut-next:hover {
+      color: #5a91ff;
+      background:#c7f194;
+    }
+
+    .choices button:focus-visible,
+    .tut-next:focus-visible {
+      outline-offset: 2px;
+    }
+
+    .fartstore {
+      margin-top: 0;
+      padding: 14px;
+  background: linear-gradient(
+    to right,
+    #e73c7b 0% 33.33%,
+    #f7ce2b 33.33% 66.66%,
+    #2fe21b 66.66% 100%
+  );
+    }
+
+    .fartstore h2 {
+      margin: 0 0 4px;
+      font-size: 1.35rem;
+      color:#5a91ff;
+    }
+
+    .clicka-stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin: 0 0 14px;
+      padding: 10px;
+      background: #f7e527;
+      font-size: 1.1rem;
+      color:#5a91ff;
+    }
+
+    .clicka-store {
+      display: grid;
+      width:100%;
+      max-width:350px;
+      box-sizing:border-box;
+      gap: 8px;
+      margin: 16px auto 0;
+      max-height:200px;
+      overflow:auto;
+      color:#5a91ff;
+    }
+
+    .clicka-store h3 {
+      margin: 0;
+    }
+
+   .spans {
+
+font-size:25px;
+
+    }
+
+    .upgrade {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-items:center;
+      justify-content: center;
+      gap: 0px;
+      width:100%;
+      min-width:0;
+      box-sizing:border-box;
+      padding: 10px 0px;
+      background: #5a91ff;
+      color:#c7f194;
+      border:none;
+      font: inherit;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .upgrade:hover:not(:disabled) {
+      color: #5a91ff;
+      background:#c7f194;
+    }
+
+    .upgrade:focus-visible {
+      color: #5a91ff;
+      background:#c7f194;
+    }
+
+    .upgrade:disabled {
+      cursor: not-allowed;
+      opacity: .55;
+    }
+
+    .tut-next {
+      display: block;
+      margin: 10px auto 0;
+      background: #5a91ff;
+      color:#c7f194;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .spans {
+
+align-content: center;
+width:100%;
+
+    }
+
+    .hidden {
+      display: none;
+    }
+
+
+    @keyframes dialoguw {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.08) translateY(-0.2px); }
+      70% { transform: scale(.98); }
+      0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+
+
+    @keyframes yaoibouns {
+      0%, 100% { transform: scale(1); }
+      35% { transform: scale(1.05) translateY(-9px); }
+      70% { transform: scale(.98); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+
+.upgrade-price{
+
+white-space: normal;
+display:block;
+
+}
+
+
+    a {
+
+
+color:#3ba0cf;
+margin-bottom:8px;
+    }
+
+
+    
+    root, html, body {
+
+overscroll-behavior: none;
+
+
+    }
+  </style>
+</head>
+<body>
+  <main class="game">
+    <a href="index.html">home</a>
+    <h1 style="color:#5e59e4;">fart clicka</h1>
+    <p style="color:#6cdf49;" class="clickthe" id="game-hint">a wip gam :P</p>
+
+    <div class="gwindow" id="gwindow">
+      <img
+        class="gwindow-bg"
+        src="img/js/fartotchi/riva.png"
+        alt="a colorful landscape with a house">
+      <button
+        class="housespot"
+        id="house"
+        type="button"
+        aria-label="enter the house"></button>
+      <button
+        class="farter-click-target hidden"
+        id="farter-click"
+        type="button"
+        aria-label="click fart">
+      </button>
+      <img
+        class="fart hidden"
+        id="fart"
+        src="img/js/fartotchi/fart.png"
+        alt="a colorful character named fart">
+      <div class="upgrade-show hidden" id="upgrade-show" aria-hidden="true"></div>
+      <div class="speechbub hidden" id="speechbub" aria-live="polite">
+        <span id="speechbub-text"></span>
+        <button class="tut-next" id="tut-next" type="button">next</button>
+      </div>
+    </div>
+
+    <p style="color:#6cdf49;"  class="dialogue" id="dialogue" aria-live="polite">
+      in front of you is a sparkling river that curls around a colorful little house. try clicking it!
+    </p>
+    <div class="choices" id="choices" hidden>
+      <button type="button" data-choice="yes">yes!</button>
+    </div>
+    <section class="fartstore hidden" id="fartstore" aria-labelledby="fartstoretitle">
+      <h2 id="fartstoretitle">fartstore</h2>
+      <div style="background-color:#f5ff9a;border:1px solid #f7e527;border-bottom:15px solid #f5ff9a;">
+      <div class="clicka-stats">
+        <span>dabloons: <strong id="wallet">0</strong></span>
+        <span>dabloons per click: <strong id="dabloons-per-click">5</strong></span>
+        <span>dabloons per second: <strong id="dabloons-per-second">0</strong></span>
+      </div>
+      <div class="clicka-store" aria-label="Click upgrades">
+        <h3>upgrades</h3>
+        <button class="upgrade" type="button" data-upgrade="lollipop">
+          <span class="spans">lollipop</span><strong class="upgrade-price">10 dabloons - +0.5 per click</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="beetle">
+          <span class="spans">beetle</span><strong class="upgrade-price">35 dabloons - +1 per click</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="dog">
+          <span class="spans"> dog</span><strong class="upgrade-price">100 dabloons - +3 per click</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="teddybear">
+          <span class="spans">teddy bear</span><strong class="upgrade-price">500 dabloons - +5 per click</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="shoes">
+          <span class="spans">silly shoes</span><strong class="upgrade-price">1,000 dabloons - +1 per second</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="oreo">
+          <span class="spans">oreo</span><strong class="upgrade-price">2,000 dabloons - +2 per second</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="rainbow">
+          <span class="spans">kirby</span><strong class="upgrade-price">12,000 dabloons - +5 per second</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="norway">
+          <span class="spans">norway</span><strong class="upgrade-price">30,000 dabloons - +10 per second</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="quantum">
+          <span class="spans">quantum computer</span><strong class="upgrade-price">50,000 dabloons - +25 per second</strong>
+        </button>
+        <button class="upgrade" type="button" data-upgrade="yaoibutton">
+          <span class="spans">yaoi button</span><strong class="upgrade-price">100,000 dabloons - +1,000 per second</strong>
+        </button>
+      </div>
+      <button class="tut-next" id="resett" type="button">reset</button>
+      </div>
+    </section>
+  </main>
+  <script>
+
+
+
+
+
+
+
+
+
+const bgm = new Audio('https://file.garden/abX3AVUCxxVrCMhe/far(t).wav');
+bgm.loop = true;
+bgm.volume = 0.5; 
+
+function startMusic() {
+  bgm.play();
+  document.removeEventListener('click', startMusic);
+  document.removeEventListener('keydown', startMusic);
+}
+
+document.addEventListener('click', startMusic);
+document.addEventListener('keydown', startMusic);
+
+
+    const house = document.getElementById("house");
+    const choices = document.getElementById("choices");
+    const fart = document.getElementById("fart");
+    const dialogue = document.getElementById("dialogue");
+    const fartSstore = document.getElementById("fartstore");
+    const farterClick = document.getElementById("farter-click");
+    const upgradeShow = document.getElementById("upgrade-show");
+    const yaoiButtonSound = new Audio("https://file.garden/abX3AVUCxxVrCMhe/roblox-explosion-sound.mp3"); yaoiButtonSound.volume = 0.2;
+    const speechbub = document.getElementById("speechbub");
+    const speechbubText = document.getElementById("speechbub-text");
+    const tutNext = document.getElementById("tut-next");
+    const gameHint = document.getElementById("game-hint");
+    const wallet = document.getElementById("wallet");
+    const dabloonsPerClickDisplay = document.getElementById("dabloons-per-click");
+    const dabloonsPerSecondDisplay = document.getElementById("dabloons-per-second");
+    const upgrades = {
+      lollipop: { cost: 10, click: 0.5, perSecond: 0, name: "lollipop", image: "https://file.garden/abX3AVUCxxVrCMhe/purepng.com-colorful-lollipopfood-child-kids-stick-tasty-sugar-taste-eating-lollipop-swirl-lolly-fun-childhood-licking-colorful-941524625514mdojc.png" },
+      beetle: { cost: 35, click: 1, perSecond: 0, name: "beetle", image: "https://file.garden/abX3AVUCxxVrCMhe/Japanese-Beetle.png" },
+      dog: { cost: 100, click: 3, perSecond: 0, name: "dog", image: "https://file.garden/abX3AVUCxxVrCMhe/614.png" },
+      teddybear: { cost: 500, click: 5, perSecond: 0, name: "teddy bear", image: "https://file.garden/abX3AVUCxxVrCMhe/Teddy_Bloxpin.webp" },
+      shoes: { cost: 1000, click: 0, perSecond: 1, name: "silly shoes", image: "https://file.garden/abX3AVUCxxVrCMhe/1c4699c7-e9fe-4f70-9757-59f194bda1f5.webp" },
+      oreo: { cost: 2000, click: 0, perSecond: 2, name: "oreo", image: "https://file.garden/abX3AVUCxxVrCMhe/Mint.png" },
+      rainbow: { cost: 12000, click: 0, perSecond: 5, name: "kirby", image: "img/kirb.gif" },
+      norway: { cost: 30000, click: 0, perSecond: 10, name: "norway", image: "https://file.garden/abX3AVUCxxVrCMhe/norway%20its%20norway.gif" },
+      quantum: { cost: 50000, click: 0, perSecond: 25, name: "quantum computer", image: "https://file.garden/abX3AVUCxxVrCMhe/novera-hero.png.webp" },
+      yaoibutton: { cost: 100000, click: 0, perSecond: 1000, name: "yaoi button", image: "https://file.garden/abX3AVUCxxVrCMhe/yaoi2.gif" }
+    };
+    const tut = [
+      "it me fart!!!!!",
+      "click me and u get dabloons"
+    ];
+    let money = 0;
+    let dabloonsPerClick = 1;
+    let dabloonsPerSecond = 0;
+    let tutStep = 0;
+    let gameStarted = false;
+    let upgradeShowCount = 0;
+    let yaoiButtonPurchased = false;
+    let shownUpgradeImages = [];
+    let resetttingGame = false;
+    const saveKey = "amiiga-fart-clicka-save";
+
+    function loadGame() {
+      let serialized;
+      try {
+        serialized = localStorage.getItem(saveKey);
+      } catch (error) {
+        console.error("save game could not be accessed", error);
+        return null;
+      }
+
+      if (serialized === null) return null;
+
+      let save;
+      try {
+        save = JSON.parse(serialized);
+      } catch (error) {
+        console.error("save game could not be parsed", error);
+        return null;
+      }
+
+      if (
+        !save ||
+        save.version !== 1 ||
+        !Number.isFinite(save.money) ||
+        save.money < 0 ||
+        !Number.isFinite(save.dabloonsPerClick) ||
+        save.dabloonsPerClick < 0 ||
+        !Number.isFinite(save.dabloonsPerSecond) ||
+        save.dabloonsPerSecond < 0 ||
+        typeof save.gameStarted !== "boolean" ||
+        typeof save.yaoiButtonPurchased !== "boolean" ||
+        (save.shownUpgradeImages !== undefined &&
+          (!Array.isArray(save.shownUpgradeImages) ||
+            !save.shownUpgradeImages.every((image) => {
+              if (typeof image === "string") {
+                return Object.prototype.hasOwnProperty.call(upgrades, image);
+              }
+              return image &&
+                Object.prototype.hasOwnProperty.call(upgrades, image.name) &&
+                Number.isFinite(image.x) &&
+                image.x >= 0 &&
+                image.x <= 100 &&
+                Number.isFinite(image.y) &&
+                image.y >= 0 &&
+                image.y <= 100;
+            })))
+      ) {
+        console.error("save data is invalid");
+        return null;
+      }
+
+      return save;
+    }
+
+    const savedGame = loadGame();
+    if (savedGame) {
+      money = savedGame.money;
+      dabloonsPerClick = savedGame.dabloonsPerClick;
+      dabloonsPerSecond = savedGame.dabloonsPerSecond;
+      gameStarted = savedGame.gameStarted;
+      yaoiButtonPurchased = savedGame.yaoiButtonPurchased;
+      shownUpgradeImages = (savedGame.shownUpgradeImages || []).map((image) =>
+        typeof image === "string" ? { name: image, x: null, y: null } : image
+      );
+    }
+
+    function saveGame() {
+      if (resetttingGame) return;
+      try {
+        localStorage.setItem(saveKey, JSON.stringify({
+          version: 1,
+          money,
+          dabloonsPerClick,
+          dabloonsPerSecond,
+          gameStarted,
+          yaoiButtonPurchased,
+          shownUpgradeImages
+        }));
+      } catch (error) {
+        console.error("could not save game", error);
+      }
+    }
+
+    function formatDabloons(value) {
+      return Math.round(value).toLocaleString();
+    }
+
+    function getUpgradeCost(name) {
+      const purchases = shownUpgradeImages.filter((imageRecord) => imageRecord.name === name).length;
+      return Math.ceil(upgrades[name].cost * Math.pow(1.15, purchases));
+    }
+
+    function updateClicka() {
+      wallet.textContent = formatDabloons(money);
+      dabloonsPerClickDisplay.textContent = formatDabloons(dabloonsPerClick);
+      dabloonsPerSecondDisplay.textContent = formatDabloons(dabloonsPerSecond);
+      document.querySelectorAll("[data-upgrade]").forEach((button) => {
+        const upgrade = upgrades[button.dataset.upgrade];
+        const cost = getUpgradeCost(button.dataset.upgrade);
+        button.disabled = money < cost;
+        button.querySelector(".upgrade-price").textContent = `${cost.toLocaleString()} dabloons - +${(upgrade.click || upgrade.perSecond).toLocaleString()} per ${upgrade.perSecond > 0 ? "second" : "click"}`;
+      });
+      saveGame();
+    }
+
+    function startPassiveIncome() {
+      window.setInterval(() => {
+        if (dabloonsPerSecond === 0) return;
+        money += dabloonsPerSecond;
+        updateClicka();
+      }, 1000);
+    }
+
+    function showTutStep() {
+      speechbubText.textContent = tut[tutStep];
+      tutNext.textContent = tutStep === tut.length - 1 ? "start making bank bro" : "ok";
+    }
+
+    function overlapsFartClickTarget(image, x, y) {
+      const overlayBounds = upgradeShow.getBoundingClientRect();
+      const clickBounds = farterClick.getBoundingClientRect();
+      const clickLeft = clickBounds.left - overlayBounds.left;
+      const clickTop = clickBounds.top - overlayBounds.top;
+      const clickRight = clickBounds.right - overlayBounds.left;
+      const clickBottom = clickBounds.bottom - overlayBounds.top;
+      return x < clickRight &&
+        x + image.offsetWidth > clickLeft &&
+        y < clickBottom &&
+        y + image.offsetHeight > clickTop;
+    }
+
+    function randomSafeUpgradePosition(image, fromX) {
+      const maxX = Math.max(0, upgradeShow.clientWidth - image.offsetWidth);
+      const maxY = Math.max(0, upgradeShow.clientHeight - image.offsetHeight);
+      const overlayBounds = upgradeShow.getBoundingClientRect();
+      const clickBounds = farterClick.getBoundingClientRect();
+      const clickLeft = clickBounds.left - overlayBounds.left;
+      const clickRight = clickBounds.right - overlayBounds.left;
+      const side = Number.isFinite(fromX)
+        ? fromX + image.offsetWidth <= clickLeft
+          ? "left"
+          : fromX >= clickRight
+            ? "right"
+            : null
+        : null;
+      for (let attempt = 0; attempt < 1000; attempt += 1) {
+        const x = Math.random() * maxX;
+        const y = Math.random() * maxY;
+        const staysOnSide = !side ||
+          (side === "left" && x + image.offsetWidth <= clickLeft) ||
+          (side === "right" && x >= clickRight);
+        if (staysOnSide && !overlapsFartClickTarget(image, x, y)) return { x, y };
+      }
+      throw new Error("Could not find a safe position for an upgrade image.");
+    }
+
+    function gowhiteboygoYaoiButton(image, x, y, imageRecord) {
+      const { x: nextX, y: nextY } = randomSafeUpgradePosition(image, x);
+      const animation = image.animate(
+        [{ left: `${x}px`, top: `${y}px` }, { left: `${nextX}px`, top: `${nextY}px` }],
+        { duration: 180, easing: "linear", fill: "forwards" }
+      );
+
+      animation.onfinish = () => {
+        image.style.left = `${nextX}px`;
+        image.style.top = `${nextY}px`;
+        imageRecord.x = upgradeShow.clientWidth ? nextX / upgradeShow.clientWidth * 100 : imageRecord.x;
+        imageRecord.y = upgradeShow.clientHeight ? nextY / upgradeShow.clientHeight * 100 : imageRecord.y;
+        animation.cancel();
+        gowhiteboygoYaoiButton(image, nextX, nextY, imageRecord);
+      };
+    }
+
+    function showUpgradeImage(imageRecord) {
+      const { name } = imageRecord;
+      const upgrade = upgrades[name];
+      const image = document.createElement("img");
+      image.className = "upgrade-show-image";
+      image.src = upgrade.image;
+      image.alt = `${upgrade.name} upgrade`;
+      image.style.left = "0px";
+      image.style.top = "0px";
+      image.style.zIndex = upgradeShowCount + 1;
+      upgradeShowCount += 1;
+      upgradeShow.append(image);
+      upgradeShow.classList.remove("hidden");
+      const maxX = Math.max(0, upgradeShow.clientWidth - image.offsetWidth);
+      const maxY = Math.max(0, upgradeShow.clientHeight - image.offsetHeight);
+      let x = Number.isFinite(imageRecord.x)
+        ? Math.min(maxX, Math.max(0, upgradeShow.clientWidth * imageRecord.x / 100))
+        : NaN;
+      let y = Number.isFinite(imageRecord.y)
+        ? Math.min(maxY, Math.max(0, upgradeShow.clientHeight * imageRecord.y / 100))
+        : NaN;
+      if (!Number.isFinite(x) || !Number.isFinite(y) || overlapsFartClickTarget(image, x, y)) {
+        ({ x, y } = randomSafeUpgradePosition(image));
+      }
+      imageRecord.x = upgradeShow.clientWidth ? x / upgradeShow.clientWidth * 100 : 0;
+      imageRecord.y = upgradeShow.clientHeight ? y / upgradeShow.clientHeight * 100 : 0;
+      if (name === "yaoibutton") {
+        image.style.left = `${x}px`;
+        image.style.top = `${y}px`;
+        gowhiteboygoYaoiButton(image, x, y, imageRecord);
+      } else {
+        image.style.left = `${imageRecord.x}%`;
+        image.style.top = `${imageRecord.y}%`;
+      }
+    }
+
+    function purchaseUpgrade(name) {
+      const upgrade = upgrades[name];
+      if (!upgrade) return;
+      const cost = getUpgradeCost(name);
+      if (money < cost) return;
+
+      if (name === "yaoibutton" && !yaoiButtonPurchased) {
+        yaoiButtonPurchased = true;
+        yaoiButtonSound.currentTime = 0;
+        yaoiButtonSound.play();
+      }
+
+      money -= cost;
+      dabloonsPerClick += upgrade.click;
+      dabloonsPerSecond += upgrade.perSecond;
+      const imageRecord = { name, x: null, y: null };
+      shownUpgradeImages.push(imageRecord);
+      showUpgradeImage(imageRecord);
+      dialogue.textContent = `${upgrade.name} has been purchased! you now make ${formatDabloons(dabloonsPerClick)} dabloons per click.`;
+      updateClicka();
+    }
+
+    function clickFart() {
+      if (!gameStarted) return;
+
+      money += dabloonsPerClick;
+      dialogue.textContent = `+${formatDabloons(dabloonsPerClick)} ${Math.round(dabloonsPerClick) === 1 ? "dabloon" : "dabloons"}! good job`;
+      fart.classList.remove("fart--happy");
+      void fart.offsetWidth;
+      
+      
+
+const box = document.getElementById("dialogue");
+
+function replayAnimation() {
+  dialogue.classList.remove("dialoguw");
+  void dialogue.offsetWidth;
+  dialogue.classList.add("dialoguw");
+}
+
+replayAnimation();
+
+
+      fart.classList.add("fart--happy");
+      updateClicka();
+    }
+
+    house.addEventListener("click", () => {
+      house.classList.add("hidden");
+      choices.hidden = false;
+      dialogue.textContent = "would you like to enter?";
+      choices.querySelector('[data-choice="yes"]').focus();
+    });
+
+    choices.addEventListener("click", (event) => {
+      const choice = event.target.closest("[data-choice]");
+      if (!choice) return;
+
+      choices.hidden = true;
+      if (choice.dataset.choice === "yes") {
+        document.getElementById("gwindow").classList.add("gwindow--farter-found");
+        fart.classList.remove("hidden");
+        farterClick.classList.remove("hidden");
+        speechbub.classList.remove("hidden");
+        gameHint.textContent = "a wip gam :P";
+        dialogue.textContent = "you found fart! what a surprise ^_^";
+        tutStep = 0;
+        showTutStep();
+      }
+    });
+
+    tutNext.addEventListener("click", () => {
+      tutStep += 1;
+      if (tutStep < tut.length) {
+        showTutStep();
+        return;
+      }
+
+      
+
+      speechbub.classList.add("hidden");
+      fartSstore.classList.remove("hidden");
+      gameStarted = true;
+      gameHint.textContent = "a wip gam :P";
+      dialogue.textContent = "click fart";
+      updateClicka();
+      startPassiveIncome();
+      farterClick.focus();
+    });
+
+    farterClick.addEventListener("click", clickFart);
+
+    document.querySelector(".clicka-store").addEventListener("click", (event) => {
+      const button = event.target.closest("[data-upgrade]");
+      if (button) purchaseUpgrade(button.dataset.upgrade);
+    });
+
+    document.getElementById("resett").addEventListener("click", () => {
+      if (!window.confirm("do you want to reset?")) return;
+      localStorage.removeItem(saveKey);
+      resetttingGame = true;
+      window.location.reload();
+    });
+
+    window.addEventListener("storage", (event) => {
+      if (event.key !== saveKey || event.newValue !== null) return;
+      resetttingGame = true;
+      localStorage.removeItem(saveKey);
+      window.location.reload();
+    });
+
+    if (gameStarted) {
+      house.classList.add("hidden");
+      choices.hidden = true;
+      document.getElementById("gwindow").classList.add("gwindow--farter-found");
+      fart.classList.remove("hidden");
+      farterClick.classList.remove("hidden");
+      speechbub.classList.add("hidden");
+      fartSstore.classList.remove("hidden");
+      gameHint.textContent = "a wip gam :P";
+      dialogue.textContent = "click fart";
+      shownUpgradeImages.forEach(showUpgradeImage);
+      updateClicka();
+      startPassiveIncome();
+    }
+
+    window.addEventListener("pagehide", () => {
+      if (resetttingGame) return;
+      const bounds = upgradeShow.getBoundingClientRect();
+      shownUpgradeImages.forEach((imageRecord, index) => {
+        if (imageRecord.name !== "yaoibutton" || !bounds.width || !bounds.height) return;
+        const image = upgradeShow.children[index];
+        if (!image) return;
+        const imageBounds = image.getBoundingClientRect();
+        imageRecord.x = Math.max(0, Math.min(100, (imageBounds.left - bounds.left) / bounds.width * 100));
+        imageRecord.y = Math.max(0, Math.min(100, (imageBounds.top - bounds.top) / bounds.height * 100));
+      });
+      saveGame();
+    });
+    
+  </script>
+</body>
+</html>
